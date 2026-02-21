@@ -1,0 +1,242 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* CAT-inspired color palette - Light mode */
+        --background: 0.98 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        
+        /* CAT Yellow - Primary brand color */
+        --primary: 0.75 0.18 85;
+        --primary-foreground: 0.15 0 0;
+        
+        /* CAT Orange - Accent color */
+        --secondary: 0.65 0.20 45;
+        --secondary-foreground: 0.15 0 0;
+        
+        --muted: 0.96 0 0;
+        --muted-foreground: 0.50 0 0;
+        --accent: 0.96 0 0;
+        --accent-foreground: 0.15 0 0;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        --border: 0.90 0 0;
+        --input: 0.90 0 0;
+        --ring: 0.75 0.18 85;
+        
+        /* CAT Black */
+        --cat-black: 0.15 0 0;
+        /* CAT Yellow */
+        --cat-yellow: 0.75 0.18 85;
+        /* CAT Orange */
+        --cat-orange: 0.65 0.20 45;
+        
+        --chart-1: 0.75 0.18 85;
+        --chart-2: 0.65 0.20 45;
+        --chart-3: 0.50 0.15 200;
+        --chart-4: 0.60 0.12 150;
+        --chart-5: 0.70 0.10 300;
+    }
+
+    .dark {
+        --background: 0.15 0 0;
+        --foreground: 0.98 0 0;
+        --card: 0.20 0 0;
+        --card-foreground: 0.98 0 0;
+        --popover: 0.18 0 0;
+        --popover-foreground: 0.98 0 0;
+        
+        /* CAT Yellow - Primary brand color (adjusted for dark mode) */
+        --primary: 0.75 0.18 85;
+        --primary-foreground: 0.15 0 0;
+        
+        /* CAT Orange - Accent color */
+        --secondary: 0.65 0.20 45;
+        --secondary-foreground: 0.15 0 0;
+        
+        --muted: 0.25 0 0;
+        --muted-foreground: 0.65 0 0;
+        --accent: 0.30 0 0;
+        --accent-foreground: 0.98 0 0;
+        
+        --destructive: 0.60 0.25 27;
+        --destructive-foreground: 0.98 0 0;
+        
+        --border: 0.30 0 0;
+        --input: 0.30 0 0;
+        --ring: 0.75 0.18 85;
+        
+        --chart-1: 0.75 0.18 85;
+        --chart-2: 0.65 0.20 45;
+        --chart-3: 0.55 0.15 200;
+        --chart-4: 0.65 0.12 150;
+        --chart-5: 0.75 0.10 300;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    /* CAT-inspired utility classes */
+    .text-cat-yellow {
+        color: oklch(var(--cat-yellow));
+    }
+    
+    .text-cat-orange {
+        color: oklch(var(--cat-orange));
+    }
+    
+    .text-cat-black {
+        color: oklch(var(--cat-black));
+    }
+    
+    .bg-cat-yellow {
+        background-color: oklch(var(--cat-yellow));
+    }
+    
+    .bg-cat-orange {
+        background-color: oklch(var(--cat-orange));
+    }
+    
+    .bg-cat-black {
+        background-color: oklch(var(--cat-black));
+    }
+    
+    .border-cat-yellow {
+        border-color: oklch(var(--cat-yellow));
+    }
+    
+    .border-cat-orange {
+        border-color: oklch(var(--cat-orange));
+    }
+    
+    .border-cat-black {
+        border-color: oklch(var(--cat-black));
+    }
+    
+    /* Dynamic shadow effects */
+    .shadow-glow {
+        box-shadow: 0 0 20px oklch(var(--cat-yellow) / 0.5);
+    }
+    
+    /* Grid pattern background */
+    .bg-grid-pattern {
+        background-image: 
+            linear-gradient(oklch(var(--cat-yellow) / 0.1) 1px, transparent 1px),
+            linear-gradient(90deg, oklch(var(--cat-yellow) / 0.1) 1px, transparent 1px);
+        background-size: 50px 50px;
+    }
+    
+    /* Radial gradient */
+    .bg-gradient-radial {
+        background-image: radial-gradient(circle, var(--tw-gradient-stops));
+    }
+    
+    /* Animation utilities */
+    .animate-fade-in {
+        animation: fadeIn 0.8s ease-out forwards;
+    }
+    
+    .animate-fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+    }
+    
+    .animate-slide-in-right {
+        animation: slideInRight 0.8s ease-out forwards;
+    }
+    
+    .animate-slide-down {
+        animation: slideDown 0.3s ease-out forwards;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        box-shadow: 0 0 20px oklch(var(--cat-yellow) / 0.5);
+    }
+    50% {
+        box-shadow: 0 0 40px oklch(var(--cat-yellow) / 0.8);
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: oklch(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+    background: oklch(var(--cat-yellow));
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--cat-orange));
+}

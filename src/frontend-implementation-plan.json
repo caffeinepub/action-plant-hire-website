@@ -1,0 +1,138 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Action Plant Hire Modern Landing Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create Home page with company logo, hero section, tagline, equipment imagery, and contact information",
+      "acceptanceCriteria": [
+        "Home page displays Action.png logo prominently",
+        "Hero section includes equipment photos and company tagline",
+        "All contact details (mobile, landline, website, email) are visible and clickable where appropriate"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create Home page component featuring the Action.png logo prominently in the header, a dynamic hero section with equipment imagery from the assets directory, the company tagline 'Brisbane's Leading Bob Cat & Excavator & Skid Loader Hire Company', and a contact information section displaying mobile (0408 721 114), landline (07-3277-8955), website (www.actionplanthire.com.au), and email (laurence@actionmachineryhire.com.au) with appropriate click-to-call and mailto links"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create About Us page describing company services and expertise in Brisbane equipment hire",
+      "acceptanceCriteria": [
+        "About Us page is accessible via navigation",
+        "Page content describes the company's equipment hire services",
+        "Page emphasizes Brisbane location and industry leadership"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create About Us page component describing Action Plant Hire Pty Ltd's expertise in Bob Cat, Excavator, and Skid Loader hire services in Brisbane, emphasizing the company's industry leadership and local presence in the Brisbane area"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Gallery page displaying all 17 uploaded images in responsive grid layout",
+      "acceptanceCriteria": [
+        "Gallery page displays all 17 uploaded images in static assets directory",
+        "Images are arranged in a responsive grid layout",
+        "Images are viewable at appropriate sizes with optional modal/lightbox viewing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/GalleryPage.tsx",
+          "operation": "create",
+          "description": "Create Gallery page component displaying all 17 uploaded images (Action.png, cat_272d31709101224_24eba40f7b.webp, Brisbane.jpg, https___mediacache.homeimprovementpages.com.au_creative_galleries_1205001_1210000_1206609_original_images_915016.jpg, diggermate-mini-excavator-hire.webp, Sand,Soil & Gravel Removal Sunnybank Hills.jpg, csm_skidloader_home_construction__105_of_300__95a70b600d.jpg, Container Hire Sunnybank Hills Action Plant Hire Pty Ltd.jpg, Screenshot_20251204_141723_Maps.jpg, Excavation & Earthmoving Sunnybank Hills Action Plant Hire Pty Ltd.jpeg, Container Transport Sunnybankhills Action Plant Hire.jpg, Cat 272D2.jpeg, Cat 272D2 Skid Steer ( Bob Cat ).jpeg, IMG_4570.jpeg, Mustang 2044 Skid Steer.jpeg, IMG_3883.jpeg, Hammar Side Loader.jpeg) from frontend/public/assets directory in a responsive grid layout with lightbox/modal functionality for viewing full-size images"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Contact Us page with contact form and company contact details display",
+      "acceptanceCriteria": [
+        "Contact Us page includes a functional contact form",
+        "All contact details are prominently displayed",
+        "Form submissions are processed by the backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "create",
+          "description": "Create Contact Us page component featuring a contact form (name, email, phone, message fields) that submits to the backend, and prominently displays company contact details (Mobile: 0408 721 114, Landline: 07-3277-8955, Website: www.actionplanthire.com.au, Email: laurence@actionmachineryhire.com.au) with click-to-call and mailto links"
+        },
+        {
+          "path": "frontend/src/hooks/useContactForm.ts",
+          "operation": "create",
+          "description": "Create custom hook for managing contact form state, validation, and submission logic that posts form data to the backend"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement multi-page navigation structure between Home, About Us, Gallery, and Contact Us",
+      "acceptanceCriteria": [
+        "Navigation menu is visible on all pages",
+        "Navigation links direct to correct pages",
+        "Current page is indicated in navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Configure React Router with routes for Home (/), About Us (/about), Gallery (/gallery), and Contact Us (/contact) pages, ensuring proper navigation structure and current page indication"
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create Navigation component with links to Home, About Us, Gallery, and Contact Us pages, including active state styling to indicate the current page and displaying the Action Plant Hire logo"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create Layout component that wraps all pages with the Navigation component and provides consistent page structure across the application"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply modern, dynamic, flashy design with construction-industry aesthetics and CAT-inspired color scheme",
+      "acceptanceCriteria": [
+        "Design uses bold, high-energy color palette appropriate for construction industry",
+        "Visual elements include dynamic transitions and animations",
+        "Overall aesthetic conveys professionalism and industry expertise"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Extend global styles with construction-industry aesthetics including bold typography, dynamic transition effects, and animation keyframes that convey energy and professionalism"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with custom color palette inspired by CAT equipment branding (yellow/orange/black high-contrast scheme), custom animations for dynamic transitions, and extended spacing/sizing utilities for bold visual impact"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Render all 17 uploaded images as static assets in frontend public directory",
+      "acceptanceCriteria": [
+        "All 17 images are stored in frontend/public/assets",
+        "Images are accessible and optimized for web display"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/.gitkeep",
+          "operation": "create",
+          "description": "Ensure frontend/public/assets directory exists for storing the 17 uploaded images (Action.png, cat_272d31709101224_24eba40f7b.webp, Brisbane.jpg, https___mediacache.homeimprovementpages.com.au_creative_galleries_1205001_1210000_1206609_original_images_915016.jpg, diggermate-mini-excavator-hire.webp, Sand,Soil & Gravel Removal Sunnybank Hills.jpg, csm_skidloader_home_construction__105_of_300__95a70b600d.jpg, Container Hire Sunnybank Hills Action Plant Hire Pty Ltd.jpg, Screenshot_20251204_141723_Maps.jpg, Excavation & Earthmoving Sunnybank Hills Action Plant Hire Pty Ltd.jpeg, Container Transport Sunnybankhills Action Plant Hire.jpg, Cat 272D2.jpeg, Cat 272D2 Skid Steer ( Bob Cat ).jpeg, IMG_4570.jpeg, Mustang 2044 Skid Steer.jpeg, IMG_3883.jpeg, Hammar Side Loader.jpeg) as static web-optimized assets"
+        }
+      ]
+    }
+  ]
+}

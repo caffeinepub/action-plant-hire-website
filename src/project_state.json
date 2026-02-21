@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Multi-page landing website for Action Plant Hire Pty Ltd, a Brisbane-based equipment hire company specializing in Bob Cat, Excavator, and Skid Loader rentals. Includes Home, About Us, Gallery, and Contact Us pages with modern, dynamic, flashy design.",
+  "architectural_notes": [
+    "Multi-page website structure with separate pages for Home, About Us, Gallery, and Contact Us",
+    "Company branding: Action Plant Hire Pty Ltd",
+    "Contact details: Mobile 0408 721 114, Landline 07-3277-8955, Email laurence@actionmachineryhire.com.au, Website www.actionplanthire.com.au",
+    "Modern, dynamic, and flashy design aesthetic required",
+    "Gallery will incorporate user-provided images"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-home-page-featuring-the-company-logo-action-png-hero-section-with-equipment-imagery-company-tagline-brisbane-s-leading-bob-cat-excavator-skid-loader-hire-company-and-contact-information-mobile-0408-721-114-landline-07-3277-8955-website-www-actionplanthire-com-au-email-laurence-actionmachineryhire-com-au",
+      "title": "Create a Home page featuring the company logo (Action.png), hero section with equipment imagery, company tagline 'Brisbane's Leading Bob Cat & Excavator & Skid Loader Hire Company', and contact information (Mobile: 0408 721 114, Landline: 07-3277-8955, Website: www.actionplanthire.com.au, Email: laurence@actionmachineryhire.com.au)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-page-describing-action-plant-hire-pty-ltd-s-services-and-expertise-in-bob-cat-excavator-and-skid-loader-hire-in-brisbane",
+      "title": "Create an About Us page describing Action Plant Hire Pty Ltd's services and expertise in Bob Cat, Excavator, and Skid Loader hire in Brisbane",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-gallery-page-displaying-all-17-uploaded-images-action-png-cat-272d31709101224-24eba40f7b-webp-brisbane-jpg-https-mediacache-homeimprovementpages-com-au-creative-galleries-1205001-1210000-1206609-original-images-915016-jpg-diggermate-mini-excavator-hire-webp-sand-soil-gravel-removal-sunnybank-hills-jpg-csm-skidloader-home-construction-105-of-300-95a70b600d-jpg-container-hire-sunnybank-hills-action-plant-hire-pty-ltd-jpg-screenshot-20251204-141723-maps-jpg-excavation-earthmoving-sunnybank-hills-action-plant-hire-pty-ltd-jpeg-container-transport-sunnybankhills-action-plant-hire-jpg-cat-272d2-jpeg-cat-272d2-skid-steer-bob-cat-jpeg-img-4570-jpeg-mustang-2044-skid-steer-jpeg-img-3883-jpeg-hammar-side-loader-jpeg-in-a-responsive-grid-layout",
+      "title": "Create a Gallery page displaying all 17 uploaded images (Action.png, cat_272d31709101224_24eba40f7b.webp, Brisbane.jpg, https___mediacache.homeimprovementpages.com.au_creative_galleries_1205001_1210000_1206609_original_images_915016.jpg, diggermate-mini-excavator-hire.webp, Sand,Soil & Gravel Removal Sunnybank Hills.jpg, csm_skidloader_home_construction__105_of_300__95a70b600d.jpg, Container Hire Sunnybank Hills Action Plant Hire Pty Ltd.jpg, Screenshot_20251204_141723_Maps.jpg, Excavation & Earthmoving Sunnybank Hills Action Plant Hire Pty Ltd.jpeg, Container Transport Sunnybankhills Action Plant Hire.jpg, Cat 272D2.jpeg, Cat 272D2 Skid Steer ( Bob Cat ).jpeg, IMG_4570.jpeg, Mustang 2044 Skid Steer.jpeg, IMG_3883.jpeg, Hammar Side Loader.jpeg) in a responsive grid layout",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-us-page-with-a-contact-form-and-display-of-company-contact-details-mobile-0408-721-114-landline-07-3277-8955-website-www-actionplanthire-com-au-email-laurence-actionmachineryhire-com-au",
+      "title": "Create a Contact Us page with a contact form and display of company contact details (Mobile: 0408 721 114, Landline: 07-3277-8955, Website: www.actionplanthire.com.au, Email: laurence@actionmachineryhire.com.au)",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-multi-page-navigation-structure-allowing-users-to-navigate-between-home-about-us-gallery-and-contact-us-pages",
+      "title": "Implement multi-page navigation structure allowing users to navigate between Home, About Us, Gallery, and Contact Us pages",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-dynamic-and-flashy-visual-design-with-bold-construction-industrial-aesthetics-featuring-high-contrast-colors-yellow-orange-black-inspired-by-cat-equipment-branding-dynamic-transitions-and-engaging-animations-that-reflect-the-heavy-machinery-industry",
+      "title": "Apply a modern, dynamic, and flashy visual design with bold construction/industrial aesthetics featuring high-contrast colors (yellow/orange/black inspired by CAT equipment branding), dynamic transitions, and engaging animations that reflect the heavy machinery industry",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create Home page with modern dynamic flashy design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Create About Us page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create Gallery page displaying provided images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create Contact Us page with company contact details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Render all 17 uploaded images as static assets in frontend/public/assets directory for use across all pages",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Action Plant Hire Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

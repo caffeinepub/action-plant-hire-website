@@ -1,0 +1,137 @@
+{
+  "kind": "build_request",
+  "title": "Create modern dynamic landing website for Action Plant Hire",
+  "projectName": "Action Plant Hire",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Home page featuring the company logo (Action.png), hero section with equipment imagery, company tagline 'Brisbane's Leading Bob Cat & Excavator & Skid Loader Hire Company', and contact information (Mobile: 0408 721 114, Landline: 07-3277-8955, Website: www.actionplanthire.com.au, Email: laurence@actionmachineryhire.com.au)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page displays Action.png logo prominently",
+        "Hero section includes equipment photos and company tagline",
+        "All contact details (mobile, landline, website, email) are visible and clickable where appropriate"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create an About Us page describing Action Plant Hire Pty Ltd's services and expertise in Bob Cat, Excavator, and Skid Loader hire in Brisbane",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Us page is accessible via navigation",
+        "Page content describes the company's equipment hire services",
+        "Page emphasizes Brisbane location and industry leadership"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Gallery page displaying all 17 uploaded images (Action.png, cat_272d31709101224_24eba40f7b.webp, Brisbane.jpg, https___mediacache.homeimprovementpages.com.au_creative_galleries_1205001_1210000_1206609_original_images_915016.jpg, diggermate-mini-excavator-hire.webp, Sand,Soil & Gravel Removal Sunnybank Hills.jpg, csm_skidloader_home_construction__105_of_300__95a70b600d.jpg, Container Hire Sunnybank Hills Action Plant Hire Pty Ltd.jpg, Screenshot_20251204_141723_Maps.jpg, Excavation & Earthmoving Sunnybank Hills Action Plant Hire Pty Ltd.jpeg, Container Transport Sunnybankhills Action Plant Hire.jpg, Cat 272D2.jpeg, Cat 272D2 Skid Steer ( Bob Cat ).jpeg, IMG_4570.jpeg, Mustang 2044 Skid Steer.jpeg, IMG_3883.jpeg, Hammar Side Loader.jpeg) in a responsive grid layout",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Using all the above images",
+          "Gallery"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery page displays all 17 uploaded images in static assets directory",
+        "Images are arranged in a responsive grid layout",
+        "Images are viewable at appropriate sizes with optional modal/lightbox viewing"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Contact Us page with a contact form and display of company contact details (Mobile: 0408 721 114, Landline: 07-3277-8955, Website: www.actionplanthire.com.au, Email: laurence@actionmachineryhire.com.au)",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact Us page includes a functional contact form",
+        "All contact details are prominently displayed",
+        "Form submissions are processed by the backend"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement multi-page navigation structure allowing users to navigate between Home, About Us, Gallery, and Contact Us pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Home ,About Us, Gallery & Contact Us page all separately"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation menu is visible on all pages",
+        "Navigation links direct to correct pages",
+        "Current page is indicated in navigation"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a modern, dynamic, and flashy visual design with bold construction/industrial aesthetics featuring high-contrast colors (yellow/orange/black inspired by CAT equipment branding), dynamic transitions, and engaging animations that reflect the heavy machinery industry",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "modern dynamic flashy Landing page website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Design uses bold, high-energy color palette appropriate for construction industry",
+        "Visual elements include dynamic transitions and animations",
+        "Overall aesthetic conveys professionalism and industry expertise"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Render all 17 uploaded images as static assets in frontend/public/assets directory for use across all pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 17 images are stored in frontend/public/assets",
+        "Images are accessible and optimized for web display"
+      ]
+    }
+  ],
+  "constraints": [
+    "All uploaded images must be used in the Gallery page",
+    "Navigation must work as separate pages (not single-page scroll)",
+    "Contact details must appear consistently across relevant pages"
+  ],
+  "nonGoals": [
+    "E-commerce or booking system functionality",
+    "User authentication or login system",
+    "Equipment inventory management",
+    "Real-time chat or messaging features"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko backend actor defining ContactForm and CompanyContactInfo types, with a query function that returns hardcoded company contact details (mobile, landline, website, email).",
+  "feature_evidence.json": "Feature evidence report documenting four implemented features: Home page with logo and contact info, About Us page, Gallery page with 17 images, and Contact Us page with form and company details.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files including components, pages, hooks, and configuration files for the Action Plant Hire website.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining light and dark theme colors using OKLCH color space, including CAT brand colors (yellow, orange, black) and design tokens.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx for the Action Plant Hire Website.",
+  "frontend/src/App.tsx": "Main app component configuring TanStack Router with four routes (home, about, gallery, contact) all wrapped in a Layout component.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying company logo, contact information with icons, service area details, social media links, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component providing consistent page structure with Navigation header, main content area with Outlet for route rendering, and Footer.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation header with logo, desktop/mobile menu toggle, active route highlighting, and prominent call-to-action phone button.",
+  "frontend/src/hooks/useActor.ts": "React Query hook managing backend actor creation with Internet Identity authentication, handling both authenticated and anonymous actors with automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and context provider for Internet Identity authentication on ICP, managing login state, identity persistence, and delegation validation with configurable AuthClient options.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook that fetches company contact information from the backend actor using TanStack Query.",
+  "frontend/src/index.css": "Tailwind CSS configuration with CAT brand colors (yellow, orange, black) defining light/dark mode themes and custom utility classes for gradients, animations, and brand-specific styling.",
+  "frontend/src/main.tsx": "Application entry point that renders the root component with QueryClient and InternetIdentityProvider wrappers.",
+  "frontend/src/pages/AboutPage.tsx": "About page component showcasing Action Plant Hire's company story, values (excellence, customer focus, quality, reliability, safety, local expertise), and brand positioning as Brisbane's leading equipment hire company.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with a form for customer inquiries and display of company contact information fetched from the backend, including toast notifications for form submission.",
+  "frontend/src/pages/GalleryPage.tsx": "Gallery page displaying categorized images of equipment, services, and locations with filtering functionality and modal image viewer using Dialog components.",
+  "frontend/src/pages/HomePage.tsx": "React component for the home page featuring a hero section with company branding, service cards for Bob Cat/Excavator/Skid Loader hire, feature highlights, and call-to-action buttons with contact information.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining custom color schemes (including CAT brand colors), animations, typography, container queries, and extended theme properties for the project.",
+  "project_state.json": "Project metadata describing a multi-page landing website for Action Plant Hire Pty Ltd with Home, About Us, Gallery, and Contact pages, including company contact details and architectural notes."
+}
